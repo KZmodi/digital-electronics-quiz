@@ -59,7 +59,10 @@ h2{font-size:1.08rem;line-height:1.4}
 .formula,.option,.result{line-height:1.9}
 .overbar{display:inline-block;border-top:1px solid currentColor;line-height:1.08;white-space:nowrap}
 .overbar:has(.overbar){padding-top:.17em}
-.answer-formula{font-family:"Cambria Math","STIX Two Text",serif;font-size:1.13em;line-height:1.55;margin:.3em 0;overflow-wrap:normal}
+.overbar + .overbar{margin-inline-start:.1em}
+.answer-formula{font-family:"Cambria Math","STIX Two Text",serif;font-size:1.13em;line-height:1.7;margin:.3em 0;overflow-wrap:normal}
+.answer-steps{margin:.6em 0;padding-inline-start:1.5em}
+.answer-steps li + li{margin-top:.6em}
 sub{line-height:0}
 ol,ul{padding-inline-start:1.5em}
 table{width:100%;border-collapse:collapse;margin:.7em 0;font-size:.94rem}

@@ -4,7 +4,11 @@
   const add = (id, html) => set(id, byId.get(id).answer + html);
   const pictureOnly = (id, drawing) => set(id,
     byId.get(id).answer.replace(/\s*<img\b[^>]*>/g, "") + drawing);
-  const math = (...lines) => lines.map(line => '<div class="answer-formula">' + line + "</div>").join("");
+  const math = (...lines) => lines.map(line => {
+    const spaced = line.replace(/<[^>]*>|&[\w#]+;|[+＝=]/g, token =>
+      /^[+＝=]$/.test(token) ? " " + token + " " : token);
+    return '<div class="answer-formula">' + spaced + "</div>";
+  }).join("");
   const sub = (symbol, index) => symbol + "<sub>" + index + "</sub>";
   const d = i => sub("D", i);
   const y = i => n(sub("Y", i));
@@ -135,9 +139,18 @@
     "p7-s1": ["P = ("+n("A")+"+B)(B+"+n("A")+"C) = B+"+n("A")+"C", "L = P("+n("A")+"+"+n("B")+"C)", "= "+n("A")+"B+"+n("A")+"C"],
     "p8-s1": ["Y = A + BCD + AD + B", "= A + B"],
     "p9-s1": ["F₁ = "+n("A")+"("+n("C")+"+"+n("B")+")+BC", "= "+n("A")+n("BC")+"+BC", "= "+n("A")+"+BC"],
-    "p11-s2": ["F = "+n("A")+n("B")+"C+D(A+B)+CDEFG", "D(A+B)+"+n("A")+n("B")+"C 覆盖 CDEFG", "F = "+n("A")+n("B")+"C+AD+BD"]
   };
   for (const [id,steps] of Object.entries(algebra)) set(id, math(...steps));
+
+  const recallTerm = n("A") + n("B") + "C";
+  set("p11-s2",
+    '<p><strong>最简与或式</strong></p>' + math("F = " + recallTerm + " + AD + BD") +
+    '<ol class="answer-steps"><li>合并含 D 的三项。' +
+    math("AD + ABD = AD", "AD + " + n("A") + "BD = D(A + B)") +
+    '</li><li>检验 CDEFG 能否删去。CDEFG = 1 时，C = D = 1。' +
+    '<ul><li>A、B 至少一个为 1 时，D(A + B) = 1。</li>' +
+    '<li>A = B = 0 时，' + recallTerm + ' = 1。</li></ul>' +
+    '<p>两种情况下，剩余项都已使 F = 1，因此可删去 CDEFG。</p></li></ol>');
 
   // 第 5 章。每一根线对应一个引脚或有名称的网络，低有效端带反相泡。
   function decode138(groups, address = ["A","B","C"], enables = ["1","0","0"]) {
