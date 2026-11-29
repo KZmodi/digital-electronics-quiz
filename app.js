@@ -102,7 +102,7 @@ function renderQuestion(q, list, mode) {
     : '<div class="actions"><button id="reveal" class="button primary" type="button">查看答案</button></div>'}
     <div class="result" id="result" hidden>
       <p class="status" id="feedback" role="status"></p>
-      <section><h2>答案</h2><div>${answer}</div></section>
+      <section><h2>答案</h2><div>${answer}${q.answerWork ?? ""}</div></section>
       ${q.explanation ? `<section><h2>解析</h2><div>${q.explanation}</div></section>` : ""}
       ${q.note ? `<p class="note">${q.note}</p>` : ""}
       ${multipleChoice ? "" : '<div class="actions" id="mark"><button class="button primary" type="button" data-correct="true">标为正确</button><button class="button" type="button" data-correct="false">标为错误</button></div>'}
