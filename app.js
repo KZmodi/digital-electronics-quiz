@@ -86,7 +86,7 @@ function renderQuestion(q, list, mode) {
     ? `<a class="button" href="${route(mode, q.chapter, list[index + offset].id)}">${label}</a>`
     : `<a class="button" href="${route(mode, q.chapter)}">返回题目列表</a>`;
   const answer = autoGrade
-    ? (q.chapter === 6 ? keys.join("、") : keys.map(key => `${key}. ${q.options[choices.indexOf(key)]}`).join("<br>"))
+    ? (q.chapter <= 7 ? keys.join("、") : keys.map(key => `${key}. ${q.options[choices.indexOf(key)]}`).join("<br>"))
     : q.answerText ?? q.answer;
   const scanPages = q.scans ?? (q.image && originalScans[q.page] && !q.pageLabel ? [q.page] : []);
   const scanLinks = scanPages.map(page =>
