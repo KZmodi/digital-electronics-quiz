@@ -3,7 +3,7 @@ const recallPage = (page, image) => ({
   pageLabel: `2025 回忆版 PDF 第 ${page} 页`,
   ...(image ? { image: `assets/recall-2025-${image}.png` } : {})
 });
-const recallDiagram = (name, alt) => `<img class="zoomable drawn" src="assets/recall-2025-${name}.svg" alt="${alt}">`;
+const recallDiagram = (name, alt) => `<img class="zoomable drawn" src="assets/recall-2025-${name}.svg?v=2" alt="${alt}">`;
 
 questions.push(
   recall2025("s2", "二", 3, 1,
