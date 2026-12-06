@@ -150,18 +150,20 @@ function renderQuestion(q, list, mode) {
 }
 
 let zoom = 1;
+let maxZoom = 4;
 const smaller = document.querySelector("#smaller");
 const larger = document.querySelector("#larger");
 function resizeImage(value) {
-  zoom = Math.max(1, Math.min(4, value));
+  zoom = Math.max(1, Math.min(maxZoom, value));
   viewerImage.style.width = `${viewport.clientWidth * zoom}px`;
   smaller.disabled = zoom === 1;
-  larger.disabled = zoom === 4;
+  larger.disabled = zoom === maxZoom;
 }
 function openImage(img) {
   viewerImage.src = img.src;
   viewerImage.alt = img.alt;
   viewer.showModal();
+  maxZoom = img.hasAttribute("data-wiring") ? 8 : 4;
   resizeImage(1);
   viewport.scrollTo(0, 0);
 }

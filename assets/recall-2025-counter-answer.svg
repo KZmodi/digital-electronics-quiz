@@ -1,142 +1,275 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 615" width="420" height="615" role="img" aria-label="74LS161 异步级联引脚接线">
-<rect width="420" height="615" fill="white"/>
-<text x="16" y="22" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">两片 74LS161 的引脚接线（同名信号相连）</text>
-<rect x="61" y="45" width="106" height="216" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="114.0" y="60" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">74LS161 个位 U</text>
-<path d="M43 78H53" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<circle cx="57" cy="78" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="78" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/RESET</text>
-<text x="72" y="78" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CR</text>
-<path d="M43 98H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="98" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="72" y="98" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₃</text>
-<path d="M43 118H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="118" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="72" y="118" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₂</text>
-<path d="M43 138H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="138" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="72" y="138" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₁</text>
-<path d="M43 158H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="158" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="72" y="158" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₀</text>
-<path d="M43 178H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="178" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<text x="72" y="178" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eₜ</text>
-<path d="M43 198H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="198" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<text x="72" y="198" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eₚ</text>
-<path d="M43 218H61" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<path d="M61 213l7 5l-7 5" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="40" y="218" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CP</text>
-<text x="72" y="218" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CP</text>
-<path d="M175 238H189" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<circle cx="171" cy="238" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="157" y="238" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">LD</text>
-<text x="192" y="238" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/LDᵤ</text>
-<path d="M167 98h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="159" y="98" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₃</text>
-<text x="187" y="98" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₃</text>
-<path d="M167 118h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="159" y="118" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₂</text>
-<text x="187" y="118" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₂</text>
-<path d="M167 138h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="159" y="138" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₁</text>
-<text x="187" y="138" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₁</text>
-<path d="M167 158h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="159" y="158" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₀</text>
-<text x="187" y="158" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₀</text>
-<text x="159" y="198" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CO</text>
-<path d="M167 198h15" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="185" y="198" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">NC</text>
-<rect x="257" y="45" width="106" height="216" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="310.0" y="60" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">74LS161 十位 T</text>
-<path d="M239 78H249" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<circle cx="253" cy="78" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="78" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/RESET</text>
-<text x="268" y="78" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CR</text>
-<path d="M239 98H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="98" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S</text>
-<text x="268" y="98" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₃</text>
-<path d="M239 118H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="118" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="268" y="118" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₂</text>
-<path d="M239 138H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="138" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">0</text>
-<text x="268" y="138" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₁</text>
-<path d="M239 158H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="158" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S</text>
-<text x="268" y="158" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">D₀</text>
-<path d="M239 178H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="178" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<text x="268" y="178" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eₜ</text>
-<path d="M239 198H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="198" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<text x="268" y="198" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eₚ</text>
-<path d="M239 218H257" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<path d="M257 213l7 5l-7 5" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="236" y="218" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CPₜ</text>
-<text x="268" y="218" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CP</text>
-<path d="M371 238H385" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<circle cx="367" cy="238" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="353" y="238" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">LD</text>
-<text x="388" y="238" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/LDₜ</text>
-<path d="M363 98h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="355" y="98" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₃</text>
-<text x="383" y="98" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T₃</text>
-<path d="M363 118h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="355" y="118" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₂</text>
-<text x="383" y="118" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T₂</text>
-<path d="M363 138h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="355" y="138" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₁</text>
-<text x="383" y="138" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T₁</text>
-<path d="M363 158h17" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="355" y="158" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Q₀</text>
-<text x="383" y="158" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T₀</text>
-<text x="355" y="198" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CO</text>
-<path d="M363 198h15" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="381" y="198" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">NC</text>
-<text x="16" y="285" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">状态译码（四位逐位匹配，见解析公式）</text>
-<text x="20" y="309" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U＝9</text>
-<text x="230" y="309" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eᵤ</text>
-<path d="M161 309H216" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="20" y="332" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T＝5 且 U＝8</text>
-<text x="230" y="332" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S 的 D 端</text>
-<path d="M161 332H216" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="20" y="355" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">T＝9 且 U＝9</text>
-<text x="230" y="355" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">W 的 D 端、CO</text>
-<path d="M161 355H216" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="20" y="379" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S、W 由外部 CP 的下降沿采样，/RESET 为 0 清零。</text>
-<text x="16" y="409" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">加载与十位时钟</text>
-<rect x="105" y="433" width="47" height="40" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="128.5" y="448" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<circle cx="156" cy="453" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="81" y="453" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">Eᵤ</text>
-<path d="M85 453H105" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<path d="M160 453H191" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="198" y="453" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/LDᵤ</text>
-<rect x="290" y="433" width="47" height="40" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="313.5" y="448" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">≥1</text>
-<circle cx="341" cy="453" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="266" y="444" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S</text>
-<path d="M270 444H290" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="266" y="462" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">W</text>
-<path d="M270 462H290" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<path d="M345 453H373" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="378" y="453" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">/LDₜ</text>
-<rect x="91" y="493" width="47" height="40" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="114.5" y="508" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">1</text>
-<circle cx="142" cy="513" r="4" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="67" y="513" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₃</text>
-<path d="M71 513H91" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<rect x="91" y="548" width="47" height="40" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="114.5" y="563" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">&amp;</text>
-<text x="67" y="558" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">S</text>
-<path d="M71 558H91" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="67" y="578" text-anchor="end" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">U₀</text>
-<path d="M71 578H91" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<rect x="260" y="523" width="47" height="40" fill="white" stroke="#195d58" stroke-width="1.6"/>
-<text x="283.5" y="538" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">≥1</text>
-<path d="M146 513H202V534H260 M138 568H202V553H260 M307 543H349" fill="none" stroke="#195d58" stroke-width="1.6"/>
-<text x="355" y="543" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">CPₜ</text>
-<text x="20" y="604" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="13" fill="#172e38">NC 表示本方案未使用芯片的 CO 引脚。</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="2580" height="785" viewBox="0 0 2580 785">
+<rect width="2580" height="785" fill="white"/>
+<g stroke="#172e38" stroke-width="1.6" fill="none">
+<path d="M30 394H1815"/>
+<path d="M141 168H50V394"/>
+<path d="M452 168H361V394"/>
+<path d="M1638 210H1627V394"/>
+<path d="M1826 210H1815V394"/>
+<path d="M30 98H30V394"/>
+<path d="M60 409H391"/>
+<path d="M149 189H60V409"/>
+<path d="M149 210H70V409"/>
+<path d="M149 231H80V409"/>
+<path d="M149 252H90V409"/>
+<path d="M460 210H381V409"/>
+<path d="M460 231H391V409"/>
+<path d="M80 98H80V409"/>
+<path d="M100 424H421"/>
+<path d="M149 273H100V424"/>
+<path d="M149 294H110V424"/>
+<path d="M460 273H411V424"/>
+<path d="M460 294H421V424"/>
+<path d="M105 98H105V424"/>
+<path d="M55 439H1805"/>
+<path d="M149 315H120V439"/>
+<path d="M1638 189H1617V439"/>
+<path d="M1826 189H1805V439"/>
+<path d="M55 98H55V439"/>
+<path d="M130 454H2073"/>
+<path d="M141 336H130V454"/>
+<path d="M2062 168H2073V454"/>
+<path d="M332 469H2382"/>
+<path d="M273 168H332V469"/>
+<path d="M663 168H614V469"/>
+<path d="M832 168H783V469"/>
+<path d="M2403 168H2382V469"/>
+<path d="M322 484H793"/>
+<path d="M273 189H322V484"/>
+<path d="M655 189H624V484"/>
+<path d="M824 189H793V484"/>
+<path d="M312 499H803"/>
+<path d="M273 210H312V499"/>
+<path d="M655 210H634V499"/>
+<path d="M824 210H803V499"/>
+<path d="M302 514H2246"/>
+<path d="M273 231H302V514"/>
+<path d="M663 231H644V514"/>
+<path d="M824 231H813V514"/>
+<path d="M2265 189H2246V514"/>
+<path d="M371 529H2236"/>
+<path d="M460 189H371V529"/>
+<path d="M460 252H401V529"/>
+<path d="M1731 168H1750V529"/>
+<path d="M2125 168H2096V529"/>
+<path d="M2265 168H2236V529"/>
+<path d="M431 544H2493"/>
+<path d="M460 315H431V544"/>
+<path d="M2474 168H2493V544"/>
+<path d="M441 559H2207"/>
+<path d="M452 336H441V559"/>
+<path d="M2196 168H2207V559"/>
+<path d="M608 574H1121"/>
+<path d="M584 168H608V574"/>
+<path d="M993 168H952V574"/>
+<path d="M1170 168H1121V574"/>
+<path d="M602 589H1131"/>
+<path d="M584 189H602V589"/>
+<path d="M1001 189H962V589"/>
+<path d="M1162 189H1131V589"/>
+<path d="M596 604H1141"/>
+<path d="M584 210H596V604"/>
+<path d="M993 210H972V604"/>
+<path d="M1162 210H1141V604"/>
+<path d="M590 619H1151"/>
+<path d="M584 231H590V619"/>
+<path d="M1001 231H982V619"/>
+<path d="M1170 231H1151V619"/>
+<path d="M745 634H1972"/>
+<path d="M726 168H745V634"/>
+<path d="M1480 189H1461V634"/>
+<path d="M1991 168H1972V634"/>
+<path d="M914 649H1321"/>
+<path d="M895 168H914V649"/>
+<path d="M1340 189H1321V649"/>
+<path d="M1083 664H1311"/>
+<path d="M1064 168H1083V664"/>
+<path d="M1340 168H1311V664"/>
+<path d="M1252 679H1451"/>
+<path d="M1233 168H1252V679"/>
+<path d="M1480 168H1451V679"/>
+<path d="M1422 694H1607"/>
+<path d="M1403 168H1422V694"/>
+<path d="M1646 168H1607V694"/>
+<path d="M1562 709H2535"/>
+<path d="M1543 168H1562V709"/>
+<path d="M1834 168H1795V709"/>
+<path d="M2535 98H2535V709"/>
+<path d="M1938 724H2106"/>
+<path d="M1919 168H1938V724"/>
+<path d="M2125 189H2106V724"/>
+<path d="M2347 739H2392"/>
+<path d="M2328 168H2347V739"/>
+<path d="M2411 189H2392V739"/>
+<circle cx="50" cy="394" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="361" cy="394" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1627" cy="394" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1815" cy="394" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="30" cy="394" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="60" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="70" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="80" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="90" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="381" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="391" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="80" cy="409" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="100" cy="424" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="110" cy="424" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="411" cy="424" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="421" cy="424" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="105" cy="424" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="120" cy="439" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1617" cy="439" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1805" cy="439" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="55" cy="439" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="130" cy="454" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2073" cy="454" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="332" cy="469" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="614" cy="469" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="783" cy="469" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2382" cy="469" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="322" cy="484" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="624" cy="484" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="793" cy="484" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="312" cy="499" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="634" cy="499" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="803" cy="499" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="302" cy="514" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="644" cy="514" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="813" cy="514" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2246" cy="514" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="371" cy="529" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="401" cy="529" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1750" cy="529" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2096" cy="529" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2236" cy="529" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="431" cy="544" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2493" cy="544" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="441" cy="559" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2207" cy="559" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="608" cy="574" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="952" cy="574" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1121" cy="574" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="602" cy="589" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="962" cy="589" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1131" cy="589" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="596" cy="604" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="972" cy="604" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1141" cy="604" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="590" cy="619" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="982" cy="619" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1151" cy="619" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="745" cy="634" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1461" cy="634" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1972" cy="634" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="914" cy="649" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1321" cy="649" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1083" cy="664" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1311" cy="664" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1252" cy="679" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1451" cy="679" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1422" cy="694" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1607" cy="694" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1562" cy="709" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1795" cy="709" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2535" cy="709" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="1938" cy="724" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2106" cy="724" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2347" cy="739" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="2392" cy="739" r="2.5" fill="#172e38" stroke="none"/>
+</g>
+<g stroke="#172e38" stroke-width="1.6" fill="none" font-family="sans-serif"><style>text{fill:#172e38;stroke:none}</style>
+<rect x="149" y="126" width="124" height="238" fill="white"/>
+<text x="211.0" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">74LS161（个位）</text>
+<text x="157" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<circle cx="145" cy="168" r="4" fill="white"/>
+<text x="157" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">D3</text>
+<text x="157" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">D2</text>
+<text x="157" y="231" text-anchor="start" dominant-baseline="middle" font-size="13">D1</text>
+<text x="157" y="252" text-anchor="start" dominant-baseline="middle" font-size="13">D0</text>
+<text x="157" y="273" text-anchor="start" dominant-baseline="middle" font-size="13">Eₜ</text>
+<text x="157" y="294" text-anchor="start" dominant-baseline="middle" font-size="13">Eₚ</text>
+<text x="157" y="315" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<path d="M149 310l8 5l-8 5"/>
+<text x="157" y="336" text-anchor="start" dominant-baseline="middle" font-size="13">LD</text>
+<circle cx="145" cy="336" r="4" fill="white"/>
+<text x="265" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q₃</text>
+<text x="265" y="189" text-anchor="end" dominant-baseline="middle" font-size="13">Q₂</text>
+<text x="265" y="210" text-anchor="end" dominant-baseline="middle" font-size="13">Q₁</text>
+<text x="265" y="231" text-anchor="end" dominant-baseline="middle" font-size="13">Q₀</text>
+<text x="265" y="252" text-anchor="end" dominant-baseline="middle" font-size="13">CO</text>
+<rect x="460" y="126" width="124" height="238" fill="white"/>
+<text x="522.0" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">74LS161（十位）</text>
+<text x="468" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<circle cx="456" cy="168" r="4" fill="white"/>
+<text x="468" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">D3</text>
+<text x="468" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">D2</text>
+<text x="468" y="231" text-anchor="start" dominant-baseline="middle" font-size="13">D1</text>
+<text x="468" y="252" text-anchor="start" dominant-baseline="middle" font-size="13">D0</text>
+<text x="468" y="273" text-anchor="start" dominant-baseline="middle" font-size="13">Eₜ</text>
+<text x="468" y="294" text-anchor="start" dominant-baseline="middle" font-size="13">Eₚ</text>
+<text x="468" y="315" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<path d="M460 310l8 5l-8 5"/>
+<text x="468" y="336" text-anchor="start" dominant-baseline="middle" font-size="13">LD</text>
+<circle cx="456" cy="336" r="4" fill="white"/>
+<text x="576" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q₃</text>
+<text x="576" y="189" text-anchor="end" dominant-baseline="middle" font-size="13">Q₂</text>
+<text x="576" y="210" text-anchor="end" dominant-baseline="middle" font-size="13">Q₁</text>
+<text x="576" y="231" text-anchor="end" dominant-baseline="middle" font-size="13">Q₀</text>
+<text x="576" y="252" text-anchor="end" dominant-baseline="middle" font-size="13">CO</text>
+<rect x="663" y="126" width="63" height="112" fill="white"/>
+<text x="694.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<circle cx="659" cy="189" r="4" fill="white"/>
+<circle cx="659" cy="210" r="4" fill="white"/>
+<rect x="832" y="126" width="63" height="112" fill="white"/>
+<text x="863.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<circle cx="828" cy="189" r="4" fill="white"/>
+<circle cx="828" cy="210" r="4" fill="white"/>
+<circle cx="828" cy="231" r="4" fill="white"/>
+<rect x="1001" y="126" width="63" height="112" fill="white"/>
+<text x="1032.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<circle cx="997" cy="168" r="4" fill="white"/>
+<circle cx="997" cy="210" r="4" fill="white"/>
+<rect x="1170" y="126" width="63" height="112" fill="white"/>
+<text x="1201.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<circle cx="1166" cy="189" r="4" fill="white"/>
+<circle cx="1166" cy="210" r="4" fill="white"/>
+<rect x="1340" y="126" width="63" height="70" fill="white"/>
+<text x="1371.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<rect x="1480" y="126" width="63" height="70" fill="white"/>
+<text x="1511.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<rect x="1646" y="126" width="85" height="112" fill="white"/>
+<text x="1688.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">D 触发器</text>
+<text x="1654" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">D</text>
+<text x="1654" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<path d="M1646 184l8 5l-8 5"/>
+<circle cx="1642" cy="189" r="4" fill="white"/>
+<text x="1654" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<circle cx="1642" cy="210" r="4" fill="white"/>
+<text x="1723" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q</text>
+<rect x="1834" y="126" width="85" height="112" fill="white"/>
+<text x="1876.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">D 触发器</text>
+<text x="1842" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">D</text>
+<text x="1842" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<path d="M1834 184l8 5l-8 5"/>
+<circle cx="1830" cy="189" r="4" fill="white"/>
+<text x="1842" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<circle cx="1830" cy="210" r="4" fill="white"/>
+<text x="1911" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q</text>
+<rect x="1991" y="126" width="63" height="49" fill="white"/>
+<text x="2022.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">1</text>
+<circle cx="2058" cy="168" r="4" fill="white"/>
+<rect x="2125" y="126" width="63" height="70" fill="white"/>
+<text x="2156.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">≥1</text>
+<circle cx="2192" cy="168" r="4" fill="white"/>
+<rect x="2265" y="126" width="63" height="70" fill="white"/>
+<text x="2296.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<rect x="2411" y="126" width="63" height="70" fill="white"/>
+<text x="2442.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">≥1</text>
+<circle cx="2407" cy="168" r="4" fill="white"/>
+<text x="30" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">CR̅</text>
+<text x="55" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">CP</text>
+<text x="80" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">0</text>
+<text x="105" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">1</text>
+<text x="2535" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">Cₒ</text>
+</g></svg>
