@@ -32,11 +32,21 @@ questions.push(
     recallPage(2, "jk")),
   recall2025("d6", "六", 7, 3,
     `用 74LS161 设计计数器。<ol><li>有效状态为 0～58、99（60 进制）。</li><li>使用异步级联。</li><li>给出进位输出 C<sub>O</sub>。</li></ol>`,
-    `<p>用两片 74LS161 输出十位 T、个位 U，正常计数序列为 00→01→…→58→99→00。进位 C<sub>O</sub>=(T=9)·(U=9)，在 99 时有效。</p>
-    ${recallDiagram("counter-answer", "74LS161 个位先更新，再由个位输出产生十位时钟的接线图")}`,
-    `<ol><li>两片计数使能端接 1，低有效清零端共接外部复位，正常时为 1。个位用外部 CP，在 U=9 时让低有效 LD 为 0，下一上升沿同步装入 0000，否则正常加一。</li>
-    <li>用两个下降沿 D 触发器分别锁存 S=(T=5 且 U=8) 和 W=(T=9 且 U=9)，复位时清零。十位的时钟 CP<sub>T</sub>=${n("U₃")}+SU₀，低有效置数端 LD<sub>T</sub>=${n("S+W")}，置数 D₃D₂D₁D₀ 接 S00S。</li>
-    <li>普通逢九进一时，个位 U₃ 从 1 降到 0，产生十位上升沿。58 时 S 已锁存为 1，个位 8→9 使 U₀ 从 0 升到 1，十位便装入 1001，稳定后为 99。再过一个外部下降沿，S 清零、W 置位，十位时钟先回到低电平。下一外部上升沿使个位 9→0，从而又触发十位装入 0000。</li></ol>`,
+    `<p>计数序列：00 → 01 → … → 58 → 99 → 00，共 60 个稳定状态。进位只在 99 稳定态有效。</p>
+    <img class="zoomable drawn" src="assets/recall-2025-counter-answer.svg?v=3" alt="两片 74LS161 的引脚接线、状态译码与十位时钟门电路">`,
+    `<p><strong>先译码，再接引脚。</strong>U 和 T 分别是个位和十位的四位输出。例如 U＝9 即 U₃U₂U₁U₀＝1001，所以</p>
+    <math display="block"><msub><mi>E</mi><mi>U</mi></msub><mo>=</mo><msub><mi>U</mi><mn>3</mn></msub><mover accent="true"><msub><mi>U</mi><mn>2</mn></msub><mo>¯</mo></mover><mover accent="true"><msub><mi>U</mi><mn>1</mn></msub><mo>¯</mo></mover><msub><mi>U</mi><mn>0</mn></msub></math>
+    <p>同样用四输入与逻辑匹配 T＝5（0101）、U＝8（1000）和 T＝9（1001）。两个下降沿 D 触发器共接外部 CP，D 端分别接 58、99 的译码，Q 端分别为 S、W。复位时两者清零。进位输出取 99 译码线，不经过 W 的锁存。</p>
+    <math display="block"><msub><mi>C</mi><mi>O</mi></msub><mo>=</mo><mo>(</mo><mi>T</mi><mo>=</mo><mn>9</mn><mo>)</mo><mo>⋅</mo><msub><mi>E</mi><mi>U</mi></msub></math>
+    <p>个位 CP 接外部 CP，四个预置输入接 0，低有效 LD 接 Eᵤ 的反相。十位预置 D₃、D₀ 接 S，D₂、D₁ 接 0。十位时钟与低有效置数端分别接：</p>
+    <math display="block"><msub><mi>CP</mi><mi>T</mi></msub><mo>=</mo><mover accent="true"><msub><mi>U</mi><mn>3</mn></msub><mo>¯</mo></mover><mo>+</mo><mi>S</mi><msub><mi>U</mi><mn>0</mn></msub></math>
+    <math display="block"><mover accent="true"><msub><mi>LD</mi><mi>T</mi></msub><mo>¯</mo></mover><mo>=</mo><mover accent="true"><mrow><mi>S</mi><mo>+</mo><mi>W</mi></mrow><mo>¯</mo></mover></math>
+    ${table(["起始态","个位先变","十位随后动作"],[
+      ["09、19、…、49","9 → 0，U₃ 下降","CPₜ 上升，LD 无效，十位加 1"],
+      ["58（S＝1）","8 → 9，U₀ 上升","CPₜ 上升，LD 有效，装入 1001，稳定为 99"],
+      ["99（W＝1）","9 → 0，U₃ 下降","CPₜ 上升，LD 有效，装入 0000，稳定为 00"]
+    ])}
+    <p>58 跳到 99 后，外部 CP 的下一下降沿把 S 清零、W 置 1。此时 U₃＝1，CPₜ 回到 0，为下一次个位回零产生上升沿做好准备。普通状态下，个位 7→8 使 CPₜ 下降，十位保持。外部时钟只直接驱动个位，十位由个位信号触发，因此是异步级联。</p>`,
     recallPage(3, "ls161")),
   recall2025("h7", "七", 12, 3,
     `用 HDL 语言设计数码管显示译码器。<ol><li>输入 A[3..0] 为 8421 BCD 码，带使能端 EN。</li><li>输出 D[6..0] 接共阳极数码管，另有标志位 VALID。</li></ol>`,
