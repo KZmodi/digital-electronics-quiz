@@ -85,7 +85,9 @@ function renderQuestion(q, list, mode) {
   const adjacent = (offset, label) => list[index + offset]
     ? `<a class="button" href="${route(mode, q.chapter, list[index + offset].id)}">${label}</a>`
     : `<a class="button" href="${route(mode, q.chapter)}">返回题目列表</a>`;
-  const answer = autoGrade ? keys.map(key => `${key}. ${q.options[choices.indexOf(key)]}`).join("<br>") : q.answerText ?? q.answer;
+  const answer = autoGrade
+    ? (q.chapter === 6 ? keys.join("、") : keys.map(key => `${key}. ${q.options[choices.indexOf(key)]}`).join("<br>"))
+    : q.answerText ?? q.answer;
   const scanPages = q.scans ?? (q.image && originalScans[q.page] && !q.pageLabel ? [q.page] : []);
   const scanLinks = scanPages.map(page =>
     `<a target="_blank" rel="noopener" href="https://chatgpt.com/library?file_id=${originalScans[page]}&amp;account_id=personal">核对第 ${page} 页原图</a>`
