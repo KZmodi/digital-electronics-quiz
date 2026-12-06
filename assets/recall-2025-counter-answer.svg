@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2580" height="785" viewBox="0 0 2580 785">
-<rect width="2580" height="785" fill="white"/>
-<g stroke="#172e38" stroke-width="1.6" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="785" height="2580" viewBox="0 0 785 2580">
+<rect width="785" height="2580" fill="white"/>
+<g transform="translate(785 0) rotate(90)" stroke="#172e38" stroke-width="1.6" fill="none">
 <path d="M30 394H1815"/>
 <path d="M141 168H50V394"/>
 <path d="M452 168H361V394"/>
@@ -101,175 +101,175 @@
 <path d="M2347 739H2392"/>
 <path d="M2328 168H2347V739"/>
 <path d="M2411 189H2392V739"/>
-<circle cx="50" cy="394" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="361" cy="394" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1627" cy="394" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1815" cy="394" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="30" cy="394" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="60" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="70" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="80" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="90" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="381" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="391" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="80" cy="409" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="100" cy="424" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="110" cy="424" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="411" cy="424" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="421" cy="424" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="105" cy="424" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="120" cy="439" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1617" cy="439" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1805" cy="439" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="55" cy="439" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="130" cy="454" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2073" cy="454" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="332" cy="469" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="614" cy="469" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="783" cy="469" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2382" cy="469" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="322" cy="484" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="624" cy="484" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="793" cy="484" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="312" cy="499" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="634" cy="499" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="803" cy="499" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="302" cy="514" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="644" cy="514" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="813" cy="514" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2246" cy="514" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="371" cy="529" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="401" cy="529" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1750" cy="529" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2096" cy="529" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2236" cy="529" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="431" cy="544" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2493" cy="544" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="441" cy="559" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2207" cy="559" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="608" cy="574" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="952" cy="574" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1121" cy="574" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="602" cy="589" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="962" cy="589" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1131" cy="589" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="596" cy="604" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="972" cy="604" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1141" cy="604" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="590" cy="619" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="982" cy="619" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1151" cy="619" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="745" cy="634" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1461" cy="634" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1972" cy="634" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="914" cy="649" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1321" cy="649" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1083" cy="664" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1311" cy="664" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1252" cy="679" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1451" cy="679" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1422" cy="694" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1607" cy="694" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1562" cy="709" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1795" cy="709" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2535" cy="709" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="1938" cy="724" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2106" cy="724" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2347" cy="739" r="2.5" fill="#172e38" stroke="none"/>
-<circle cx="2392" cy="739" r="2.5" fill="#172e38" stroke="none"/>
+<circle cx="50" cy="394" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="361" cy="394" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1627" cy="394" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1815" cy="394" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="30" cy="394" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="60" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="70" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="80" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="90" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="381" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="391" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="80" cy="409" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="100" cy="424" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="110" cy="424" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="411" cy="424" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="421" cy="424" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="105" cy="424" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="120" cy="439" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1617" cy="439" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1805" cy="439" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="55" cy="439" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="130" cy="454" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2073" cy="454" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="332" cy="469" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="614" cy="469" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="783" cy="469" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2382" cy="469" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="322" cy="484" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="624" cy="484" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="793" cy="484" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="312" cy="499" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="634" cy="499" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="803" cy="499" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="302" cy="514" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="644" cy="514" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="813" cy="514" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2246" cy="514" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="371" cy="529" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="401" cy="529" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1750" cy="529" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2096" cy="529" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2236" cy="529" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="431" cy="544" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2493" cy="544" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="441" cy="559" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2207" cy="559" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="608" cy="574" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="952" cy="574" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1121" cy="574" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="602" cy="589" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="962" cy="589" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1131" cy="589" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="596" cy="604" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="972" cy="604" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1141" cy="604" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="590" cy="619" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="982" cy="619" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1151" cy="619" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="745" cy="634" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1461" cy="634" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1972" cy="634" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="914" cy="649" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1321" cy="649" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1083" cy="664" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1311" cy="664" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1252" cy="679" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1451" cy="679" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1422" cy="694" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1607" cy="694" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1562" cy="709" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1795" cy="709" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2535" cy="709" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="1938" cy="724" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2106" cy="724" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2347" cy="739" r="3.2" fill="#172e38" stroke="none"/>
+<circle cx="2392" cy="739" r="3.2" fill="#172e38" stroke="none"/>
 </g>
-<g stroke="#172e38" stroke-width="1.6" fill="none" font-family="sans-serif"><style>text{fill:#172e38;stroke:none}</style>
+<g transform="translate(785 0) rotate(90)" stroke="#172e38" stroke-width="1.6" fill="none" font-family="sans-serif"><style>text{fill:#172e38;stroke:none}</style>
 <rect x="149" y="126" width="124" height="238" fill="white"/>
-<text x="211.0" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">74LS161（个位）</text>
-<text x="157" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<text x="211" y="245" transform="rotate(-90 211 245)" text-anchor="middle" dominant-baseline="middle" font-size="23">74LS161（个位）</text>
+<text x="157" y="168" transform="rotate(-90 157 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">CR</text>
 <circle cx="145" cy="168" r="4" fill="white"/>
-<text x="157" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">D3</text>
-<text x="157" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">D2</text>
-<text x="157" y="231" text-anchor="start" dominant-baseline="middle" font-size="13">D1</text>
-<text x="157" y="252" text-anchor="start" dominant-baseline="middle" font-size="13">D0</text>
-<text x="157" y="273" text-anchor="start" dominant-baseline="middle" font-size="13">Eₜ</text>
-<text x="157" y="294" text-anchor="start" dominant-baseline="middle" font-size="13">Eₚ</text>
-<text x="157" y="315" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<text x="157" y="189" transform="rotate(-90 157 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">D3</text>
+<text x="157" y="210" transform="rotate(-90 157 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">D2</text>
+<text x="157" y="231" transform="rotate(-90 157 231)" text-anchor="middle" dominant-baseline="middle" font-size="18">D1</text>
+<text x="157" y="252" transform="rotate(-90 157 252)" text-anchor="middle" dominant-baseline="middle" font-size="18">D0</text>
+<text x="157" y="273" transform="rotate(-90 157 273)" text-anchor="middle" dominant-baseline="middle" font-size="18">Eₜ</text>
+<text x="157" y="294" transform="rotate(-90 157 294)" text-anchor="middle" dominant-baseline="middle" font-size="18">Eₚ</text>
+<text x="157" y="315" transform="rotate(-90 157 315)" text-anchor="middle" dominant-baseline="middle" font-size="18">CP</text>
 <path d="M149 310l8 5l-8 5"/>
-<text x="157" y="336" text-anchor="start" dominant-baseline="middle" font-size="13">LD</text>
+<text x="157" y="336" transform="rotate(-90 157 336)" text-anchor="middle" dominant-baseline="middle" font-size="18">LD</text>
 <circle cx="145" cy="336" r="4" fill="white"/>
-<text x="265" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q₃</text>
-<text x="265" y="189" text-anchor="end" dominant-baseline="middle" font-size="13">Q₂</text>
-<text x="265" y="210" text-anchor="end" dominant-baseline="middle" font-size="13">Q₁</text>
-<text x="265" y="231" text-anchor="end" dominant-baseline="middle" font-size="13">Q₀</text>
-<text x="265" y="252" text-anchor="end" dominant-baseline="middle" font-size="13">CO</text>
+<text x="265" y="168" transform="rotate(-90 265 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₃</text>
+<text x="265" y="189" transform="rotate(-90 265 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₂</text>
+<text x="265" y="210" transform="rotate(-90 265 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₁</text>
+<text x="265" y="231" transform="rotate(-90 265 231)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₀</text>
+<text x="265" y="252" transform="rotate(-90 265 252)" text-anchor="middle" dominant-baseline="middle" font-size="18">CO</text>
 <rect x="460" y="126" width="124" height="238" fill="white"/>
-<text x="522.0" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">74LS161（十位）</text>
-<text x="468" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<text x="522" y="245" transform="rotate(-90 522 245)" text-anchor="middle" dominant-baseline="middle" font-size="23">74LS161（十位）</text>
+<text x="468" y="168" transform="rotate(-90 468 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">CR</text>
 <circle cx="456" cy="168" r="4" fill="white"/>
-<text x="468" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">D3</text>
-<text x="468" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">D2</text>
-<text x="468" y="231" text-anchor="start" dominant-baseline="middle" font-size="13">D1</text>
-<text x="468" y="252" text-anchor="start" dominant-baseline="middle" font-size="13">D0</text>
-<text x="468" y="273" text-anchor="start" dominant-baseline="middle" font-size="13">Eₜ</text>
-<text x="468" y="294" text-anchor="start" dominant-baseline="middle" font-size="13">Eₚ</text>
-<text x="468" y="315" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<text x="468" y="189" transform="rotate(-90 468 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">D3</text>
+<text x="468" y="210" transform="rotate(-90 468 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">D2</text>
+<text x="468" y="231" transform="rotate(-90 468 231)" text-anchor="middle" dominant-baseline="middle" font-size="18">D1</text>
+<text x="468" y="252" transform="rotate(-90 468 252)" text-anchor="middle" dominant-baseline="middle" font-size="18">D0</text>
+<text x="468" y="273" transform="rotate(-90 468 273)" text-anchor="middle" dominant-baseline="middle" font-size="18">Eₜ</text>
+<text x="468" y="294" transform="rotate(-90 468 294)" text-anchor="middle" dominant-baseline="middle" font-size="18">Eₚ</text>
+<text x="468" y="315" transform="rotate(-90 468 315)" text-anchor="middle" dominant-baseline="middle" font-size="18">CP</text>
 <path d="M460 310l8 5l-8 5"/>
-<text x="468" y="336" text-anchor="start" dominant-baseline="middle" font-size="13">LD</text>
+<text x="468" y="336" transform="rotate(-90 468 336)" text-anchor="middle" dominant-baseline="middle" font-size="18">LD</text>
 <circle cx="456" cy="336" r="4" fill="white"/>
-<text x="576" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q₃</text>
-<text x="576" y="189" text-anchor="end" dominant-baseline="middle" font-size="13">Q₂</text>
-<text x="576" y="210" text-anchor="end" dominant-baseline="middle" font-size="13">Q₁</text>
-<text x="576" y="231" text-anchor="end" dominant-baseline="middle" font-size="13">Q₀</text>
-<text x="576" y="252" text-anchor="end" dominant-baseline="middle" font-size="13">CO</text>
+<text x="576" y="168" transform="rotate(-90 576 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₃</text>
+<text x="576" y="189" transform="rotate(-90 576 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₂</text>
+<text x="576" y="210" transform="rotate(-90 576 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₁</text>
+<text x="576" y="231" transform="rotate(-90 576 231)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q₀</text>
+<text x="576" y="252" transform="rotate(-90 576 252)" text-anchor="middle" dominant-baseline="middle" font-size="18">CO</text>
 <rect x="663" y="126" width="63" height="112" fill="white"/>
-<text x="694.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="694.5" y="182" transform="rotate(-90 694.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <circle cx="659" cy="189" r="4" fill="white"/>
 <circle cx="659" cy="210" r="4" fill="white"/>
 <rect x="832" y="126" width="63" height="112" fill="white"/>
-<text x="863.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="863.5" y="182" transform="rotate(-90 863.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <circle cx="828" cy="189" r="4" fill="white"/>
 <circle cx="828" cy="210" r="4" fill="white"/>
 <circle cx="828" cy="231" r="4" fill="white"/>
 <rect x="1001" y="126" width="63" height="112" fill="white"/>
-<text x="1032.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="1032.5" y="182" transform="rotate(-90 1032.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <circle cx="997" cy="168" r="4" fill="white"/>
 <circle cx="997" cy="210" r="4" fill="white"/>
 <rect x="1170" y="126" width="63" height="112" fill="white"/>
-<text x="1201.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="1201.5" y="182" transform="rotate(-90 1201.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <circle cx="1166" cy="189" r="4" fill="white"/>
 <circle cx="1166" cy="210" r="4" fill="white"/>
 <rect x="1340" y="126" width="63" height="70" fill="white"/>
-<text x="1371.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="1371.5" y="161" transform="rotate(-90 1371.5 161)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <rect x="1480" y="126" width="63" height="70" fill="white"/>
-<text x="1511.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="1511.5" y="161" transform="rotate(-90 1511.5 161)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <rect x="1646" y="126" width="85" height="112" fill="white"/>
-<text x="1688.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">D 触发器</text>
-<text x="1654" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">D</text>
-<text x="1654" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<text x="1688.5" y="182" transform="rotate(-90 1688.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="23">D 触发器</text>
+<text x="1654" y="168" transform="rotate(-90 1654 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">D</text>
+<text x="1654" y="189" transform="rotate(-90 1654 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">CP</text>
 <path d="M1646 184l8 5l-8 5"/>
 <circle cx="1642" cy="189" r="4" fill="white"/>
-<text x="1654" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<text x="1654" y="210" transform="rotate(-90 1654 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">CR</text>
 <circle cx="1642" cy="210" r="4" fill="white"/>
-<text x="1723" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q</text>
+<text x="1723" y="168" transform="rotate(-90 1723 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q</text>
 <rect x="1834" y="126" width="85" height="112" fill="white"/>
-<text x="1876.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">D 触发器</text>
-<text x="1842" y="168" text-anchor="start" dominant-baseline="middle" font-size="13">D</text>
-<text x="1842" y="189" text-anchor="start" dominant-baseline="middle" font-size="13">CP</text>
+<text x="1876.5" y="182" transform="rotate(-90 1876.5 182)" text-anchor="middle" dominant-baseline="middle" font-size="23">D 触发器</text>
+<text x="1842" y="168" transform="rotate(-90 1842 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">D</text>
+<text x="1842" y="189" transform="rotate(-90 1842 189)" text-anchor="middle" dominant-baseline="middle" font-size="18">CP</text>
 <path d="M1834 184l8 5l-8 5"/>
 <circle cx="1830" cy="189" r="4" fill="white"/>
-<text x="1842" y="210" text-anchor="start" dominant-baseline="middle" font-size="13">CR</text>
+<text x="1842" y="210" transform="rotate(-90 1842 210)" text-anchor="middle" dominant-baseline="middle" font-size="18">CR</text>
 <circle cx="1830" cy="210" r="4" fill="white"/>
-<text x="1911" y="168" text-anchor="end" dominant-baseline="middle" font-size="13">Q</text>
+<text x="1911" y="168" transform="rotate(-90 1911 168)" text-anchor="middle" dominant-baseline="middle" font-size="18">Q</text>
 <rect x="1991" y="126" width="63" height="49" fill="white"/>
-<text x="2022.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">1</text>
+<text x="2022.5" y="150.5" transform="rotate(-90 2022.5 150.5)" text-anchor="middle" dominant-baseline="middle" font-size="21">1</text>
 <circle cx="2058" cy="168" r="4" fill="white"/>
 <rect x="2125" y="126" width="63" height="70" fill="white"/>
-<text x="2156.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">≥1</text>
+<text x="2156.5" y="161" transform="rotate(-90 2156.5 161)" text-anchor="middle" dominant-baseline="middle" font-size="21">≥1</text>
 <circle cx="2192" cy="168" r="4" fill="white"/>
 <rect x="2265" y="126" width="63" height="70" fill="white"/>
-<text x="2296.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">&amp;</text>
+<text x="2296.5" y="161" transform="rotate(-90 2296.5 161)" text-anchor="middle" dominant-baseline="middle" font-size="21">&amp;</text>
 <rect x="2411" y="126" width="63" height="70" fill="white"/>
-<text x="2442.5" y="145" text-anchor="middle" dominant-baseline="middle" font-size="17">≥1</text>
+<text x="2442.5" y="161" transform="rotate(-90 2442.5 161)" text-anchor="middle" dominant-baseline="middle" font-size="21">≥1</text>
 <circle cx="2407" cy="168" r="4" fill="white"/>
-<text x="30" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">CR̅</text>
-<text x="55" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">CP</text>
-<text x="80" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">0</text>
-<text x="105" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">1</text>
-<text x="2535" y="86" text-anchor="middle" dominant-baseline="middle" font-size="17">Cₒ</text>
+<text x="30" y="86" transform="rotate(-90 30 86)" text-anchor="middle" dominant-baseline="middle" font-size="18">CR̅</text>
+<text x="55" y="86" transform="rotate(-90 55 86)" text-anchor="middle" dominant-baseline="middle" font-size="18">CP</text>
+<text x="80" y="86" transform="rotate(-90 80 86)" text-anchor="middle" dominant-baseline="middle" font-size="18">0</text>
+<text x="105" y="86" transform="rotate(-90 105 86)" text-anchor="middle" dominant-baseline="middle" font-size="18">1</text>
+<text x="2535" y="86" transform="rotate(-90 2535 86)" text-anchor="middle" dominant-baseline="middle" font-size="18">Cₒ</text>
 </g></svg>

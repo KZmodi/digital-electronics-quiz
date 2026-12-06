@@ -33,7 +33,7 @@ questions.push(
   recall2025("d6", "六", 7, 3,
     `用 74LS161 设计计数器。<ol><li>有效状态为 0～58、99（60 进制）。</li><li>使用异步级联。</li><li>给出进位输出 C<sub>O</sub>。</li></ol>`,
     `<p>计数序列：00 → 01 → … → 58 → 99 → 00，共 60 个稳定状态。进位只在 99 稳定态有效。</p>
-    <img class="zoomable drawn" data-wiring src="assets/recall-2025-counter-answer.svg?v=4" alt="两片 74LS161 与译码门、下降沿触发器和控制门的完整接线图">`,
+    <img class="zoomable drawn" data-wiring src="assets/recall-2025-counter-answer.svg?v=5" alt="两片 74LS161 与译码门、下降沿触发器和控制门的完整接线图">`,
     `<p><strong>先译码，再接引脚。</strong>U 和 T 分别是个位和十位的四位输出。例如 U＝9 即 U₃U₂U₁U₀＝1001，所以</p>
     <math display="block"><msub><mi>E</mi><mi>U</mi></msub><mo>=</mo><msub><mi>U</mi><mn>3</mn></msub><mover accent="true"><msub><mi>U</mi><mn>2</mn></msub><mo>¯</mo></mover><mover accent="true"><msub><mi>U</mi><mn>1</mn></msub><mo>¯</mo></mover><msub><mi>U</mi><mn>0</mn></msub></math>
     <p>同样用四输入与逻辑匹配 T＝5（0101）、U＝8（1000）和 T＝9（1001）。两个下降沿 D 触发器共接外部 CP，D 端分别接 58、99 的译码，Q 端分别为 S、W。复位时两者清零。进位输出取 99 译码线，不经过 W 的锁存。</p>
