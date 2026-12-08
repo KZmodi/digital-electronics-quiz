@@ -11,8 +11,24 @@ const knowledgeSources = {
 
 const knowledge = (() => {
   const entry = (rating, reason, sources, topics) => ({ rating, reason, sources, topics });
+  const illustrations = {
+    kmap: ["kmap", "卡诺图四格圈示例", "沿格雷码顺序读圈。A、C 固定为 0，B、D 都在变化，因此只保留 A、C 的反变量。"],
+    mux: ["mux", "74LS153 降维接线示例", "地址接 A、B，低有效选通端接 0。按地址 00、01、10、11 依次读出 0、C、C 的反值、1。"],
+    modulo: ["modulo", "模 10 的两种回零时序", "上排在有效态 9 拉低 LD，等下一拍置数。下排一到短暂状态 10 就触发清零。"],
+    "555": ["timer", "555 无稳态电路的电容波形", "VCC 的 ⅓ 与 ⅔ 是翻转阈值。充电段用 R₁＋R₂，放电段只用 R₂。"]
+  };
+  function illustration(id) {
+    const item = illustrations[id];
+    if (!item) return "";
+    const [file, title, caption] = item;
+    return `<figure class="knowledge-figure"><img class="zoomable drawn" src="assets/knowledge/${file}.svg" alt="${title}"><figcaption><strong>${title}</strong><br>${caption}</figcaption></figure>`;
+  }
   const topic = (id, rating, title, summary, paragraphs, refs, extra = "") =>
-    [id, rating, title, summary, paragraphs.map(line => "<p>" + line + "</p>").join("") + extra, refs];
+    [id, rating, title, summary,
+      '<h3>复习要点</h3><ul class="knowledge-points">' +
+      paragraphs.flatMap(line => line.split(/(?<=。)\s*/)).filter(Boolean)
+        .map(line => "<li>" + line + "</li>").join("") +
+      "</ul>" + illustration(id) + extra, refs];
   const bar = n;
   return [
     entry(1, "两套各一道基础概念题。", ["mit"], [

@@ -25,6 +25,10 @@ h2{font-size:1.08rem;line-height:1.4}
 .knowledge-mode{grid-column:1/-1}
 .knowledge-topic summary{cursor:pointer}
 .knowledge-topic .result{overflow-wrap:anywhere}
+.knowledge-topic h3{font-size:1rem;margin:0 0 .45rem}
+.knowledge-points{display:grid;gap:.45rem;margin:.25rem 0 1rem}
+.knowledge-figure{margin:1rem 0}
+.knowledge-figure figcaption{line-height:1.5;color:var(--muted)}
 .mode,.row,.card,.empty{background:var(--paper);border:1px solid var(--line);border-radius:14px}
 .mode,.row{text-decoration:none;transition:border-color .15s,background .15s}
 .mode:hover,.row[href]:hover{background:#f7fffd;border-color:#80bdb5}
