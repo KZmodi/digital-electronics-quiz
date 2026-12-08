@@ -22,6 +22,9 @@ h2{font-size:1.08rem;line-height:1.4}
 .cover p{color:#c4dedf;margin:0}
 .modes,.rows{display:grid;gap:10px}
 .modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.knowledge-mode{grid-column:1/-1}
+.knowledge-topic summary{cursor:pointer}
+.knowledge-topic .result{overflow-wrap:anywhere}
 .mode,.row,.card,.empty{background:var(--paper);border:1px solid var(--line);border-radius:14px}
 .mode,.row{text-decoration:none;transition:border-color .15s,background .15s}
 .mode:hover,.row[href]:hover{background:#f7fffd;border-color:#80bdb5}

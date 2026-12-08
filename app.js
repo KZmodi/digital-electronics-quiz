@@ -40,13 +40,20 @@ const notice = () => storageIssue ? '<p class="note">浏览器存储不可用，
 const paperCount = new Set(questions.map(q => q.paper)).size;
 
 function render() {
-  const [mode, rawChapter, id] = location.hash.slice(1).split("/");
+  const [mode, rawChapter, id, origin] = location.hash.slice(1).split("/");
   const chapter = Number(rawChapter);
   window.scrollTo(0, 0);
+  if (mode === "knowledge") {
+    renderKnowledge(chapter, id);
+    bindImageViewers();
+    app.querySelector("details[open]")?.scrollIntoView({ block: "start" });
+    return;
+  }
   if (!Object.hasOwn(modes, mode)) {
     app.innerHTML = `<div class="cover"><h1>数字电子技术题库</h1><p>${paperCount} 套 · ${questions.length} 道题</p></div>
       <div class="modes"><a class="mode" href="#practice"><strong>顺序刷题</strong><span class="meta">按章节和题型练习</span></a>
-      <a class="mode" href="#review"><strong>错题回顾</strong><span class="meta">${questions.filter(q => wrong.has(q.id)).length} 道错题</span></a></div>${notice()}`;
+      <a class="mode" href="#review"><strong>错题回顾</strong><span class="meta">${questions.filter(q => wrong.has(q.id)).length} 道错题</span></a>
+      <a class="mode knowledge-mode" href="#knowledge"><strong>知识总结</strong><span class="meta">按章节复习考点</span></a></div>${notice()}`;
     return;
   }
   if (!Number.isInteger(chapter) || chapter < 1 || chapter > chapters.length) {
@@ -73,10 +80,38 @@ function render() {
       ${groups || `<p class="empty">${mode === "review" ? "本章没有错题。" : "本章暂无题目。"}</p>`}${notice()}`;
     return;
   }
-  renderQuestion(q, list, mode);
+  renderQuestion(q, list, mode, origin);
 }
 
-function renderQuestion(q, list, mode) {
+const stars = rating => `<span class="meta" aria-label="${rating} 星">${"★".repeat(rating)}${"☆".repeat(5 - rating)}</span>`;
+
+function renderKnowledge(chapter, topicId) {
+  const introduction = '<p class="meta">星级表示基于当前题库的复习优先级，参考试卷覆盖、已知分值、综合题占比与前置作用。同类题在同一套卷中多次出现，覆盖仍按一套计。</p>';
+  const current = knowledge[chapter - 1];
+  if (!current) {
+    app.innerHTML = `${backLink("#", "首页")}<h1>知识总结</h1>${introduction}<div class="rows">${knowledge.map((entry, i) => {
+      const items = ordered[i];
+      const papers = new Set(items.map(q => q.paper)).size;
+      const written = items.filter(q => q.type === "简答题").length;
+      return `<a class="row" href="#knowledge/${i + 1}"><span><strong>${chapterName(i + 1)}</strong><br><span class="meta">${papers} 套 · ${items.length} 题 · ${written} 道简答</span></span>${stars(entry.rating)}</a>`;
+    }).join("")}</div>`;
+    return;
+  }
+  const source = current.sources.map(key => {
+    const [name, url] = knowledgeSources[key];
+    return `<a href="${url}" target="_blank" rel="noopener noreferrer">${name}</a>`;
+  }).join(" · ");
+  app.innerHTML = `${backLink("#knowledge", "知识总结")}<h1>${chapterName(chapter)}</h1><p>${stars(current.rating)}　${current.reason}</p>
+    ${[...current.topics].sort((a, b) => b[1] - a[1]).map(([id, rating, title, summary, body, refs]) => {
+      const links = refs.map(ref => {
+        const q = ordered[chapter - 1].find(item => item.id === ref);
+        return q ? `<li><a href="#practice/${chapter}/${q.id}/${id}">第 ${q.number} 题（${pageLabel(q)}）</a></li>` : "";
+      }).join("");
+      return `<details class="card group knowledge-topic" ${id === topicId ? "open" : ""}><summary><strong>${title}</strong> ${stars(rating)}<br><span class="meta">${refs.length ? "" : "补充 · "}${summary}</span></summary><div class="result">${body}${links ? `<p><strong>代表题</strong></p><ul>${links}</ul>` : ""}</div></details>`;
+    }).join("")}<section class="group"><h2>参考资料</h2><p>${source}</p></section>`;
+}
+
+function renderQuestion(q, list, mode, origin) {
   const multipleChoice = q.type === "选择题";
   const multipleAnswers = multipleChoice && Array.isArray(q.answer);
   const keys = multipleAnswers ? q.answer : [q.answer];
@@ -92,7 +127,9 @@ function renderQuestion(q, list, mode) {
   const scanLinks = scanPages.map(page =>
     `<a target="_blank" rel="noopener" href="https://chatgpt.com/library?file_id=${originalScans[page]}&amp;account_id=personal">核对第 ${page} 页原图</a>`
   ).join("　");
-  app.innerHTML = `${backLink(route(mode, q.chapter), "返回本章")}
+  const fromKnowledge = mode === "practice" && knowledge[q.chapter - 1]?.topics.some(
+    ([id, , , , , refs]) => id === origin && refs.includes(q.id));
+  app.innerHTML = `${fromKnowledge ? backLink(route("knowledge", q.chapter, origin), "返回知识点") : backLink(route(mode, q.chapter), "返回本章")}
     <article class="card"><header class="question-head"><strong>${chapterName(q.chapter)}</strong><span class="meta">${q.type}</span></header>
     <div class="prompt"><span class="qnumber">${q.number}.（${pageLabel(q)}）</span>${q.prompt}</div>
     ${q.promptMedia ? `<img class="zoomable" src="${q.promptMedia}" alt="${pageLabel(q)}辅助配图">` : ""}
@@ -139,6 +176,10 @@ function renderQuestion(q, list, mode) {
       document.querySelectorAll("#mark button").forEach(control => control.disabled = true);
     }));
   }
+  bindImageViewers();
+}
+
+function bindImageViewers() {
   document.querySelectorAll("img.zoomable").forEach(img => {
     const button = document.createElement("button");
     button.type = "button";
