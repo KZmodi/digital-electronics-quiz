@@ -75,6 +75,8 @@ ol,ul{padding-inline-start:1.5em}
 table{width:100%;border-collapse:collapse;margin:.7em 0;font-size:.94rem}
 td,th{border:1px solid var(--line);padding:4px;text-align:center}
 th{background:#edf4f6}
+pre.ahdl{white-space:pre-wrap;overflow-wrap:normal;word-break:normal;padding:10px;font-size:clamp(12px,3.45vw,15px)}
+pre.ahdl code{font:inherit}
 pre{background:#14233a;color:#f3f6fc;border-radius:9px;overflow:auto;padding:12px;font: .83rem/1.55 Consolas,monospace}
 .media{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;padding:8px;border-radius:10px;color:var(--muted);margin:12px 0}
 .media img{max-width:100%;max-height:400px;display:block;margin:auto;object-fit:contain}
